@@ -2,8 +2,8 @@
 
 ## I'm Jessica, a Software Engineer :sparkles:
 
-- 🌟 I am currently working on a personal project called Solus Orbis.
-- 📚 I am learning more about AWS and Kubernetes.
+- 🌟 I love gardening.
+- 📚 I am learning more about cooking.
 - 🎮 I enjoy casual video game play now, but was once a hardcore World of Warcraft player.
 
 <!--START_SECTION:waka-->
